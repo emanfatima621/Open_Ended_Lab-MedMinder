@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MedMinder</string>
+    <!-- Paste your Google "Web application" OAuth client ID here (see README) -->
+    <string name="google_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+</resources>
